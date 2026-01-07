@@ -1,5 +1,4 @@
-# Crystal-Baller
-A social sports prediction platform for fun, competition, and community.
+
 # Crystal Baller 🔮
 
 Crystal Baller is a social sports prediction app.
